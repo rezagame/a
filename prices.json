@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "currency": "TOMAN",
+  "coinPacks": [
+    { "sku": "a1", "priceToman": 50000 },
+    { "sku": "a2", "priceToman": 100000 },
+    { "sku": "a3", "priceToman": 250000 },
+    { "sku": "a4", "priceToman": 500000 },
+    { "sku": "a5", "priceToman": 1000000 },
+    { "sku": "a6", "priceToman": 2000000 }
+  ],
+  "carOffers": [
+    { "sku": "a7", "name": "پژو ۲۰۶ U3", "regularPriceToman": 500000, "priceToman": 350000 },
+    { "sku": "a8", "name": "پژو ۴۰۵", "regularPriceToman": 550000, "priceToman": 385000 },
+    { "sku": "a9", "name": "پژو پارس", "regularPriceToman": 750000, "priceToman": 525000 }
+  ]
+}
