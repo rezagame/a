@@ -1,17 +1,23 @@
 {
   "schemaVersion": 1,
+  "catalogRevision": 63,
   "currency": "TOMAN",
   "coinPacks": [
-    { "sku": "a1", "priceToman": 50000 },
-    { "sku": "a2", "priceToman": 100000 },
-    { "sku": "a3", "priceToman": 250000 },
-    { "sku": "a4", "priceToman": 500000 },
-    { "sku": "a5", "priceToman": 1000000 },
-    { "sku": "a6", "priceToman": 2000000 }
+    { "sku": "a1", "priceToman": 15000 },
+    { "sku": "a2", "priceToman": 35000 },
+    { "sku": "a3", "priceToman": 79000 },
+    { "sku": "a4", "priceToman": 159000 },
+    { "sku": "a5", "priceToman": 309000 },
+    { "sku": "a6", "priceToman": 599000 }
   ],
   "carOffers": [
-    { "sku": "a7", "name": "پژو ۲۰۶ U3", "regularPriceToman": 500000, "priceToman": 350000 },
-    { "sku": "a8", "name": "پژو ۴۰۵", "regularPriceToman": 550000, "priceToman": 385000 },
-    { "sku": "a9", "name": "پژو پارس", "regularPriceToman": 750000, "priceToman": 525000 }
+    { "sku": "a7", "name": "پژو ۲۰۶ U3", "regularPriceToman": 140000, "priceToman": 98000 },
+    { "sku": "a8", "name": "پژو ۴۰۵", "regularPriceToman": 180000, "priceToman": 126000 },
+    { "sku": "a9", "name": "پژو پارس", "regularPriceToman": 220000, "priceToman": 154000 },
+    { "sku": "a17", "name": "دنا", "regularPriceToman": 249000, "priceToman": 249000 },
+    { "sku": "a18", "name": "مزدا ۶", "regularPriceToman": 300000, "priceToman": 300000 },
+    { "sku": "a19", "name": "BMW i8", "regularPriceToman": 350000, "priceToman": 350000 },
+    { "sku": "a20", "name": "رولزرویس", "regularPriceToman": 450000, "priceToman": 450000 },
+    { "sku": "a21", "name": "لامبورگینی گالاردو", "regularPriceToman": 500000, "priceToman": 500000 }
   ]
 }
